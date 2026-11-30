@@ -1,0 +1,39 @@
+@font-face{font-family:"Noto Serif SC";font-style:normal;font-weight:400;font-display:swap;src:url("fonts/NotoSerifSC-Regular.subset.woff2") format("woff2");}
+@font-face{font-family:"Noto Serif SC";font-style:normal;font-weight:700;font-display:swap;src:url("fonts/NotoSerifSC-Bold.subset.woff2") format("woff2");}
+@font-face{font-family:"Noto Sans SC";font-style:normal;font-weight:400;font-display:swap;src:url("fonts/NotoSansSC-Regular.subset.woff2") format("woff2");}
+@font-face{font-family:"Noto Sans SC";font-style:normal;font-weight:700;font-display:swap;src:url("fonts/NotoSansSC-Bold.subset.woff2") format("woff2");}
+:root{--ink:#1c1915;--muted:#5c564c;--paper:#f6f0e4;--card:#fffdf8;--line:#d9d0c0;--accent:#8b2c2c;--ok:#1f6b4a;--warn:#8a5a10;--soft:#efe6d4;}
+*{box-sizing:border-box}
+html{font-size:17px;-webkit-text-size-adjust:100%}
+body{margin:0;color:var(--ink);background:var(--paper);font-family:"Noto Serif SC",serif;line-height:1.75;padding:0 0 4rem}
+a{color:var(--accent);text-underline-offset:2px}
+.wrap{max-width:42rem;margin:0 auto;padding:1.25rem 1.1rem 2rem}
+header.hero{padding:1.6rem 0 1.1rem;border-bottom:1px solid var(--line)}
+.kicker{font-family:"Noto Sans SC",sans-serif;font-size:.78rem;letter-spacing:.12em;color:var(--accent);font-weight:700;margin:0 0 .5rem}
+h1{font-size:1.5rem;line-height:1.35;font-weight:700;margin:0 0 .7rem}
+.lede{margin:0;color:var(--muted);font-size:.95rem}
+nav.top{display:flex;flex-wrap:wrap;gap:.5rem .9rem;margin:1rem 0;font-family:"Noto Sans SC",sans-serif;font-size:.88rem}
+nav.toc{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:.9rem 1rem;margin:1.2rem 0 1.6rem}
+nav.toc strong{display:block;font-family:"Noto Sans SC",sans-serif;font-size:.82rem;margin-bottom:.3rem}
+nav.toc ol,nav.toc ul{margin:.2rem 0 0;padding-left:1.2rem}
+h2{font-size:1.2rem;margin:2.1rem 0 .8rem;padding-top:.4rem;border-top:2px solid var(--accent)}
+h3{font-size:1.02rem;margin:1.35rem 0 .4rem;color:var(--accent)}
+h4{font-size:.98rem;margin:1rem 0 .3rem}
+p,li{margin:.45rem 0}
+ul,ol{padding-left:1.2rem}
+.note,.src,.meta{font-size:.86rem;color:var(--muted);line-height:1.65}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:.95rem 1.05rem 1.05rem;margin:.85rem 0 1.15rem}
+.badge{display:inline-block;font-family:"Noto Sans SC",sans-serif;font-size:.7rem;font-weight:700;letter-spacing:.04em;border-radius:999px;padding:.08rem .5rem;margin:0 .2rem .2rem 0;vertical-align:middle}
+.g{background:#e5f3eb;color:var(--ok)}
+.y{background:#f8ecd3;color:var(--warn)}
+.w{background:var(--soft);color:var(--muted)}
+.one{background:var(--soft);border-left:3px solid var(--accent);padding:.45rem .75rem;margin:.55rem 0 .75rem;font-size:.95rem}
+.verse{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:.85rem 1rem;margin:.8rem 0}
+.verse cite{display:block;font-style:normal;font-family:"Noto Sans SC",sans-serif;font-size:.8rem;color:var(--muted);margin-top:.2rem}
+.warnbox{background:#f8ece6;border:1px solid #e4cfc6;border-radius:10px;padding:.8rem 1rem;margin:.8rem 0;font-size:.92rem}
+table{width:100%;border-collapse:collapse;font-size:.88rem;background:var(--card)}
+th,td{border:1px solid var(--line);padding:.4rem .45rem;vertical-align:top;text-align:left}
+th{background:var(--soft);font-family:"Noto Sans SC",sans-serif;font-weight:700}
+.scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:1rem 0}
+footer{margin-top:2.4rem;padding-top:1rem;border-top:1px solid var(--line);color:var(--muted);font-size:.86rem}
+.say{margin:.35rem 0;padding:.35rem 0 0;font-size:.92rem}
